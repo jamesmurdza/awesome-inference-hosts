@@ -16,3 +16,4 @@ A list of cloud hosting services offering resources for AI inference and fine-tu
 | [Brev.dev](https://brev.dev/) | Hosting and CLI tools | A100s, H100s, others | [Varies](https://brev.dev/pricing), Free for existing cloud | Deploys to AWS and GCP |
 | [Gradient.ai](https://gradient.ai/) | Fine-tuning via CLI/Python/NodeJS | Not specified | Not specified | Online console for job management |
 | [Fireworks.ai](https://fireworks.ai/) | CLI inference platform | Not specified | [Varies](https://readme.fireworks.ai/page/pricing) | Shared endpoints, supports LoRA addons |
+| [GreenPT](https://greenpt.com/api) | DeepSeek V4.1 Flash 1214, GLM-5.4, embeddings and speech recognition | Not specified | [Per token or audio hour](https://greenpt.com/models) | OpenAI-compatible API with EU inference by default |
